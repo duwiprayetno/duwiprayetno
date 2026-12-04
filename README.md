@@ -1,16 +1,19 @@
-## Hi there 👋
+# Duwi Prayetno
 
-<!--
-**duwiprayetno/duwiprayetno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Junior Web Developer** focused on practical web applications, backend development, and clear user workflows.
 
-Here are some ideas to get you started:
+Information Technology graduate from Universitas Muhammadiyah Sumatera Utara. I build with PHP/Laravel, React/TypeScript, Python/Flask, and MySQL, and I am open to junior web, Laravel, backend, and remote developer opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured work
+
+- **Personal Portfolio** — Selected projects, skills, and experience. [Repository](https://github.com/duwiprayetno/duwi-prayetno-portfolio)
+- **Ayam Penyet Baswara** — Restaurant website with a digital menu, customizable orders, cart, and WhatsApp handoff. [Repository](https://github.com/duwiprayetno/ayam-penyet-baswara)
+- **Antasena BuildApp** — Construction calculators, RAB estimates, and project workflows. [Open the live app](https://antasena-buildapp.dwiprayetno15-dp.workers.dev/)
+
+## Technologies
+
+PHP · Laravel · React · TypeScript · Python · Flask · MySQL · Supabase · Tailwind CSS · Git
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/duwi-prayetno-119a65298/) · [GitHub](https://github.com/duwiprayetno)
