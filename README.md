@@ -6,8 +6,8 @@ Information Technology graduate from Universitas Muhammadiyah Sumatera Utara. I 
 
 ## Featured work
 
-- **Personal Portfolio** — Selected projects, skills, and experience. [Repository](https://github.com/duwiprayetno/duwi-prayetno-portfolio)
-- **Ayam Penyet Baswara** — Restaurant website with a digital menu, customizable orders, cart, and WhatsApp handoff. [Repository](https://github.com/duwiprayetno/ayam-penyet-baswara)
+- **Personal Portfolio** — Selected projects, skills, and experience. [View the live portfolio](https://duwi-prayetno-portfolio.dwiprayetno15-dp.workers.dev/)
+- **Ayam Penyet Baswara** — Restaurant website with a digital menu, customizable orders, cart, and WhatsApp handoff. [View the project on my portfolio](https://duwi-prayetno-portfolio.dwiprayetno15-dp.workers.dev/)
 - **Antasena BuildApp** — Construction calculators, RAB estimates, and project workflows. [Open the live app](https://antasena-buildapp.dwiprayetno15-dp.workers.dev/)
 
 ## Technologies
